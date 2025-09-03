@@ -1,0 +1,26 @@
+{
+  "name": "soketio",
+  "version": "1.0.0",
+  "main": "serve.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "this project only for expensive of Students &amp; worker`s for room rent`s and daily Expensive with and one months counting Expensive.",
+  "dependencies": {
+    "@simplewebauthn/server": "^13.1.2",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "install": "^0.13.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.1",
+    "node-fetch": "^3.3.2",
+    "npm": "^11.4.2",
+    "sequelize": "^6.37.7",
+    "socket.io": "^4.8.1",
+    "soket.io": "^0.0.1-security"
+  }
+}
